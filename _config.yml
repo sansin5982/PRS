@@ -1,0 +1,25 @@
+title: "Polygenic Risk Scores"
+description: "From fundamentals to every major method, explained step by step on real data, in R"
+
+# Book-style theme: chapter menu on the left, search, previous/next
+remote_theme: just-the-docs/just-the-docs
+plugins:
+  - jekyll-remote-theme
+
+# Formulas are written as $$...$$ in the chapters; MathJax (_includes/head_custom.html) draws them
+markdown: kramdown
+kramdown:
+  math_engine: mathjax
+
+search_enabled: true
+heading_anchors: true
+
+aux_links:
+  "GitHub repository": "https://github.com/sansin5982/PRS"
+
+# Files that are part of the repository but not pages of the site
+exclude:
+  - Rmd/
+  - scripts/
+  - "*.Rmd"
+  - "*.R"
